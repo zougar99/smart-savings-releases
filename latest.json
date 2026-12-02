@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "1.2.0",
-  "tag": "v1.2.0",
-  "body": "Purchase goals, notification-driven in-app update (background download + install), Google Drive upload 404 fix, biometric/PIN lock. Tap Update to download and install.",
-  "htmlUrl": "https://github.com/zougar99/smart-savings-releases/releases/tag/v1.2.0",
-  "apkUrl": "https://github.com/zougar99/smart-savings-releases/releases/download/v1.2.0/SmartSavings-1.2.0.apk",
-  "apkName": "SmartSavings-1.2.0.apk",
-  "publishedAt": "2026-12-01T00:00:00Z"
+  "versionCode": 15,
+  "versionName": "1.2.1",
+  "tag": "v1.2.1",
+  "body": "Rescue plan + cash runway, end-of-month savings insights. Updated release.",
+  "htmlUrl": "https://github.com/zougar99/smart-savings-releases/releases/tag/v1.2.1",
+  "apkUrl": "https://github.com/zougar99/smart-savings-releases/releases/download/v1.2.1/SmartSavings-1.2.1.apk",
+  "apkName": "SmartSavings-1.2.1.apk",
+  "publishedAt": "2026-12-02T01:05:00Z"
 }
